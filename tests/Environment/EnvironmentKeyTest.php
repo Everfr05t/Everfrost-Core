@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Tests\Environment;
+namespace Everfrost\Rimestone\Tests\Environment;
 
-use Everfrost\Core\Environment\EnvironmentKey;
+use Everfrost\Rimestone\Environment\EnvironmentKey;
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;

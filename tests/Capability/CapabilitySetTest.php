@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Tests\Capability;
+namespace Everfrost\Rimestone\Tests\Capability;
 
-use Everfrost\Core\Capability\Capability;
-use Everfrost\Core\Capability\CapabilitySet;
+use Everfrost\Rimestone\Capability\Capability;
+use Everfrost\Rimestone\Capability\CapabilitySet;
 use PHPUnit\Framework\TestCase;
 
 final class CapabilitySetTest extends TestCase

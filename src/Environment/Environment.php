@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Environment;
+namespace Everfrost\Rimestone\Environment;
 
-use Everfrost\Core\Infrastructure\InfrastructureId;
-use Everfrost\Core\Project\ProjectId;
+use Everfrost\Rimestone\Infrastructure\InfrastructureId;
+use Everfrost\Rimestone\Project\ProjectId;
 
 final readonly class Environment
 {

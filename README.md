@@ -1,6 +1,8 @@
-# Everfrost Core
+# Rimestone
 
-Everfrost Core is the shared domain library of the Everfrost ecosystem.
+The foundation beneath everything.
+
+Rimestone is the foundational domain library of the Everfrost ecosystem.
 
 > Current stable release: **v1.0.1 — Iceheart**
 
@@ -9,7 +11,7 @@ contracts used by Everfrost components.
 
 ## Scope
 
-Everfrost Core currently models:
+Rimestone currently models:
 
 - Projects
 - Environments
@@ -18,7 +20,7 @@ Everfrost Core currently models:
 
 ## Non-goals
 
-Everfrost Core does not implement:
+Rimestone does not implement:
 
 - deployment
 - backups
@@ -37,7 +39,7 @@ Application orchestration belongs to Everfrost Platform.
 
 ## Releases
 
-Everfrost Core follows semantic versioning.
+Rimestone follows semantic versioning.
 
 The first stable release is **v1.0.1 — Iceheart**. Iceheart establishes the
 initial public domain API that will serve as the foundation of the Everfrost
@@ -47,7 +49,7 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## License
 
-Everfrost Core is licensed under the Mozilla Public License 2.0.
+Rimestone is licensed under the Mozilla Public License 2.0.
 
 See [LICENSE](LICENSE) for details.
 
@@ -96,8 +98,8 @@ composer fix
 
 ## Installation
 
-Install Everfrost Core with Composer:
+Install Rimestone with Composer:
 
 ```bash
-composer require everfrost/core
+composer require everfrost/rimestone
 ```

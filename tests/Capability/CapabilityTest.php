@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Tests\Capability;
+namespace Everfrost\Rimestone\Tests\Capability;
 
-use Everfrost\Core\Capability\Capability;
+use Everfrost\Rimestone\Capability\Capability;
 use InvalidArgumentException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;

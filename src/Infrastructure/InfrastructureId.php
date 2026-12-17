@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Infrastructure;
+namespace Everfrost\Rimestone\Infrastructure;
 
 use InvalidArgumentException;
 

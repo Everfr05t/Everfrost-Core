@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Tests\Infrastructure;
+namespace Everfrost\Rimestone\Tests\Infrastructure;
 
-use Everfrost\Core\Infrastructure\InfrastructureId;
+use Everfrost\Rimestone\Infrastructure\InfrastructureId;
 use InvalidArgumentException;
 use PHPUnit\Framework\TestCase;
 

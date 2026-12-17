@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Project;
+namespace Everfrost\Rimestone\Project;
 
 use InvalidArgumentException;
 

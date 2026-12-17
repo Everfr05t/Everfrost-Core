@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Tests\Project;
+namespace Everfrost\Rimestone\Tests\Project;
 
-use Everfrost\Core\Project\Project;
-use Everfrost\Core\Project\ProjectId;
+use Everfrost\Rimestone\Project\Project;
+use Everfrost\Rimestone\Project\ProjectId;
 use InvalidArgumentException;
 use PHPUnit\Framework\TestCase;
 

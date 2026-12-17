@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Capability;
+namespace Everfrost\Rimestone\Capability;
 
 use InvalidArgumentException;
 

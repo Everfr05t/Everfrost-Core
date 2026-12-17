@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Tests\Environment;
+namespace Everfrost\Rimestone\Tests\Environment;
 
-use Everfrost\Core\Environment\Environment;
-use Everfrost\Core\Environment\EnvironmentId;
-use Everfrost\Core\Environment\EnvironmentKey;
-use Everfrost\Core\Infrastructure\InfrastructureId;
-use Everfrost\Core\Project\ProjectId;
+use Everfrost\Rimestone\Environment\Environment;
+use Everfrost\Rimestone\Environment\EnvironmentId;
+use Everfrost\Rimestone\Environment\EnvironmentKey;
+use Everfrost\Rimestone\Infrastructure\InfrastructureId;
+use Everfrost\Rimestone\Project\ProjectId;
 use PHPUnit\Framework\TestCase;
 
 final class EnvironmentTest extends TestCase

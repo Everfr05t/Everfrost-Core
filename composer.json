@@ -1,6 +1,6 @@
 {
-    "name": "everfrost/core",
-    "description": "Shared domain primitives and models for the Everfrost ecosystem.",
+    "name": "everfrost/rimestone",
+    "description": "Foundational domain library for the Everfrost ecosystem.",
     "type": "library",
     "license": "MPL-2.0",
     "keywords": [
@@ -20,12 +20,12 @@
     },
     "autoload": {
         "psr-4": {
-            "Everfrost\\Core\\": "src/"
+            "Everfrost\\Rimestone\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Everfrost\\Core\\Tests\\": "tests/"
+            "Everfrost\\Rimestone\\Tests\\": "tests/"
         }
     },
     "scripts": {

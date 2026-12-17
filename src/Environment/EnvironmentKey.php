@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Everfrost\Core\Environment;
+namespace Everfrost\Rimestone\Environment;
 
 use InvalidArgumentException;
 

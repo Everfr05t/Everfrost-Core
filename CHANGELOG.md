@@ -5,6 +5,47 @@ All notable changes to Everfrost Core will be documented in this file.
 Everfrost Core follows semantic versioning. Stable releases may also receive a
 codename within the Everfrost theme.
 
+# Changelog
+
+This changelog tracks the evolution of Rimestone,
+formerly known as Everfrost Core.
+
+Rimestone uses Semantic Versioning. Major releases
+receive a codename inspired by the Everfrost universe.
+
+## [v2.0.0] - Winterborn 2026-12-17
+
+The second major release introduces Rimestone as
+the independent identity of Everfrost Core.
+
+### Changed
+
+- Renamed Everfrost Core to Rimestone.
+- Renamed the GitHub repository.
+- Updated project branding and documentation.
+- Updated Composer package metadata.
+- Updated PHP namespaces and autoload configuration.
+- Updated test namespaces and configuration.
+
+### Security
+
+- Updated PHPUnit to address a security advisory.
+- Updated Symfony Filesystem to address a security advisory.
+
+### Breaking Changes
+
+- The Composer package is now `everfrost/rimestone`
+  instead of `everfrost/core`.
+- The root namespace is now `Everfrost\Rimestone`
+  instead of `Everfrost\Core`.
+
+### Migration
+
+- Replace the former Composer dependency.
+- Update namespace declarations and imports.
+- Regenerate Composer autoload files.
+- Run the application test suite.
+
 ## [1.0.1] - Iceheart - 2026-10-13
 
 Maintenance release preparing Everfrost Core for public Composer distribution.

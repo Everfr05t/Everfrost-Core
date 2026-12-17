@@ -48,6 +48,12 @@ Rimestone follows semantic versioning.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
 
+## Migration
+
+Migrating from Everfrost Core?
+
+See the [migration guide](docs/migration/v1-to-v2.md).
+
 ## License
 
 Rimestone is licensed under the Mozilla Public License 2.0.

@@ -39,7 +39,7 @@ Application orchestration belongs to Everfrost Platform.
 
 ## Releases
 
-Rimestone Core follows semantic versioning.
+Rimestone follows semantic versioning.
 
 The first stable release is **v1.0.1 — Iceheart**. Iceheart establishes the
 initial public domain API that will serve as the foundation of the Everfrost
